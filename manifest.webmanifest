@@ -6,7 +6,7 @@
   "start_url": "/movamais-demo/",
   "scope": "/movamais-demo/",
   "display": "standalone",
-  "orientation": "portrait",
+  "orientation": "any",
   "background_color": "#121212",
   "theme_color": "#121212",
   "icons": [
