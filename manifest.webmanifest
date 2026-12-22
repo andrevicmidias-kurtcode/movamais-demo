@@ -1,0 +1,33 @@
+{
+  "name": "MOVA+ (demo)",
+  "short_name": "MOVA+",
+  "description": "Treinos guiados, corrida com GPS e sua evolução em um só lugar.",
+  "lang": "pt-BR",
+  "start_url": "/movamais-demo/",
+  "scope": "/movamais-demo/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#121212",
+  "theme_color": "#121212",
+  "icons": [
+    {
+      "src": "/movamais-demo/icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/movamais-demo/icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/movamais-demo/icons/maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ],
+  "id": "/movamais-demo/"
+}
